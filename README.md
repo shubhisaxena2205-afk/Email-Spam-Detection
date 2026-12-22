@@ -148,3 +148,10 @@ B.Tech – Artificial Intelligence and Machine Learning
 
 This project is developed for educational purposes. Predictions are based on patterns learned from the training dataset and should not be treated as a guarantee of email safety.
 :::
+:::writing{variant="standard" id="62841"}
+## Developer
+
+**Shubhi Saxena**
+
+GitHub: [@shubhisaxena2205-afk](https://github.com/shubhisaxena2205-afk)
+:::
